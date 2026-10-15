@@ -1,0 +1,516 @@
+{
+  "concerts": [
+    {
+      "id": "afrank_1968",
+      "artist": "Aretha Franklin",
+      "title": "Live in Stockholm, 1968",
+      "city": "Stockholm",
+      "venue": "The Concert Hall",
+      "date": "1968-05-02",
+      "genre": "Jazz",
+      "description": "Franklin’s Stockholm concert in the spring of 1968 was part of her first European tour to promote her third Atlantic Records album, \"Lady Soul\". Franklin was joined by the Sweet Inspirations, a vocal group that included her sister, Carolyn Franklin, Charnissa Jones and Wyline Ivey, as well as a stage band. The set includes the Carole King penned \"(You Make Me Feel Like) A Natural Woman\".",
+      "image_url": "https://live-sessions-audio.ams3.cdn.digitaloceanspaces.com/images/afrank.jpeg?v=1",
+      "audio_url": "https://sm-audio-prod.ams3.cdn.digitaloceanspaces.com/5ceb277f-04a6-4f36-97b6-c5edec3f5497?v=1",
+      "tracks": [
+        {
+          "title": "(I Can't Get No) Satisfaction",
+          "duration": "2:16",
+          "start": 0,
+          "end": 136.766
+        },
+        {
+          "title": "Don't Let Me Lose This Dream",
+          "duration": "2:20",
+          "start": 136.766,
+          "end": 277.099
+        },
+        {
+          "title": "Soul Serenade",
+          "duration": "3:22",
+          "start": 277.099,
+          "end": 479.46500000000003
+        },
+        {
+          "title": "Night Life",
+          "duration": "3:52",
+          "start": 479.46500000000003,
+          "end": 711.831
+        },
+        {
+          "title": "Baby I Love You",
+          "duration": "2:26",
+          "start": 711.831,
+          "end": 858.297
+        },
+        {
+          "title": "Groovin'",
+          "duration": "3:14",
+          "start": 858.297,
+          "end": 1053.03
+        },
+        {
+          "title": "(You Make Me Feel Like) A Natural Woman",
+          "duration": "3:08",
+          "start": 1053.03,
+          "end": 1241.663
+        },
+        {
+          "title": "Come Back Baby",
+          "duration": "2:37",
+          "start": 1241.663,
+          "end": 1398.796
+        },
+        {
+          "title": "Dr. Feelgood (Love Is A Serious Business)",
+          "duration": "5:28",
+          "start": 1398.796,
+          "end": 1727.196
+        }
+      ]
+    },
+    {
+      "id": "dpart_1976",
+      "artist": "Dolly Parton",
+      "title": "Indoor Country Festival, Gothenburg 1976",
+      "city": "Gothenburg",
+      "venue": "Scandinavium",
+      "date": "27869",
+      "genre": "Country",
+      "description": "Dolly Parton was one of the headliners at the first large indoor country festival, in Gothenburg 1976. In front of 8000 she, at her first Scandinavian show, performed Parton classics like ”Jolene”, ”Coat of Many Colors” and ”I Will Always Love You”.",
+      "image_url": "https://live-sessions-audio.ams3.cdn.digitaloceanspaces.com/images/dpart.jpeg?v=1",
+      "audio_url": "https://sm-audio-prod.ams3.cdn.digitaloceanspaces.com/c9168bae-de34-4d96-9867-fa52d2714c35?v=1",
+      "tracks": [
+        {
+          "title": "Joshua",
+          "duration": "4:08",
+          "start": 0,
+          "end": 248.4
+        },
+        {
+          "title": "My Tennessee Mountain Home",
+          "duration": "3:59",
+          "start": 248.4,
+          "end": 487.933
+        },
+        {
+          "title": "Coat Of Many Colors",
+          "duration": "4:05",
+          "start": 487.933,
+          "end": 733.033
+        },
+        {
+          "title": "Do I Ever Cross Your Mind",
+          "duration": "3:00",
+          "start": 733.033,
+          "end": 913.432
+        },
+        {
+          "title": "Down From Dover",
+          "duration": "5:30",
+          "start": 913.432,
+          "end": 1243.932
+        },
+        {
+          "title": "Me And Little Andy",
+          "duration": "2:39",
+          "start": 1243.932,
+          "end": 1403.498
+        },
+        {
+          "title": "Jolene",
+          "duration": "3:01",
+          "start": 1403.498,
+          "end": 1585.231
+        },
+        {
+          "title": "Love Is Like A Butterfly",
+          "duration": "2:30",
+          "start": 1585.231,
+          "end": 1735.364
+        },
+        {
+          "title": "I Will Always love You",
+          "duration": "3:11",
+          "start": 1735.364,
+          "end": 1926.48
+        },
+        {
+          "title": "The Bargain Store",
+          "duration": "3:36",
+          "start": 1926.48,
+          "end": 2143.346
+        },
+        {
+          "title": "I Am A Seeker",
+          "duration": "3:51",
+          "start": 2143.346,
+          "end": 2375.112
+        }
+      ]
+    },
+    {
+      "id": "19a9",
+      "artist": "James Brown",
+      "title": "Live At The Olympia",
+      "city": "Paris",
+      "venue": "The Olympia 1967",
+      "date": "",
+      "genre": "Funk",
+      "description": "Brown held a long residency at The Olympia in Paris late September/early October of 1967. Especially this performance on September 25 is considered an iconic part of live popular music in general with several of, at the time, fresh songs like ”Cold Sweat” but also classics like “It’s a Man’s Man’s Man’s World”.",
+      "image_url": "https://live-sessions-audio.ams3.cdn.digitaloceanspaces.com/images/JB400d7094-d25f-45ee-a6a2-bb51a3883e64.webp?v=1",
+      "audio_url": "https://sm-audio-prod.ams3.cdn.digitaloceanspaces.com/541f9433-0c6f-482a-8645-696d906019a9?v=1",
+      "tracks": [
+        {
+          "title": "Intro",
+          "duration": "1:04",
+          "start": 0,
+          "end": 64.366
+        },
+        {
+          "title": "Outta Site",
+          "duration": "1:40",
+          "start": 64.366,
+          "end": 164.832
+        },
+        {
+          "title": "Try Me",
+          "duration": "2:55",
+          "start": 164.832,
+          "end": 339.96500000000003
+        },
+        {
+          "title": "Papa's Got A Brand New Bag",
+          "duration": "14:25",
+          "start": 339.96500000000003,
+          "end": 1205.3980000000001
+        },
+        {
+          "title": "Prisoner Of Love",
+          "duration": "6:51",
+          "start": 1205.3980000000001,
+          "end": 1616.7980000000002
+        },
+        {
+          "title": "Cold Sweat",
+          "duration": "8:59",
+          "start": 1616.7980000000002,
+          "end": 2156.264
+        },
+        {
+          "title": "Maybe The Last Time",
+          "duration": "4:38",
+          "start": 2156.264,
+          "end": 2435.164
+        },
+        {
+          "title": "I Got You (I Feel Good)",
+          "duration": "0:32",
+          "start": 2435.164,
+          "end": 2435.8133333333335
+        },
+        {
+          "title": "Please Please Please",
+          "duration": "2:12",
+          "start": 2435.8133333333335,
+          "end": 2568.0463333333337
+        },
+        {
+          "title": "Cold Sweat (Reprise)",
+          "duration": "2:41",
+          "start": 2568.0463333333337,
+          "end": 2729.1463333333336
+        },
+        {
+          "title": "I Wanna Be Around",
+          "duration": "3:06",
+          "start": 2729.1463333333336,
+          "end": 2916.0453333333335
+        },
+        {
+          "title": "That's Life",
+          "duration": "4:09",
+          "start": 2916.0453333333335,
+          "end": 3165.3783333333336
+        },
+        {
+          "title": "Kansas City",
+          "duration": "4:46",
+          "start": 3165.3783333333336,
+          "end": 3451.4113333333335
+        }
+      ]
+    },
+    {
+      "id": "jlhooker_1962",
+      "artist": "John Lee Hooker",
+      "title": "The Olympia Hall",
+      "city": "Paris",
+      "venue": "The Olympia 1962",
+      "date": "22939",
+      "genre": "Blues",
+      "description": "John Lee Hooker was famous for singing a lot about sex and for sometimes changing chords in unexpected places, which meant that his band had to be on their toes when backing him. Luckily, for them, this is mainly a solo performance, three fellow musicians appearing for the last song only,",
+      "image_url": "https://live-sessions-audio.ams3.cdn.digitaloceanspaces.com/images/JHook3.jpeg?v=1",
+      "audio_url": "https://live-sessions-audio.ams3.cdn.digitaloceanspaces.com/audio/JHook_1962.mp3?v=1",
+      "tracks": [
+        {
+          "title": "Intro",
+          "duration": "1:53",
+          "start": 0,
+          "end": 113.633
+        },
+        {
+          "title": "I'm In The Mood",
+          "duration": "4:09",
+          "start": 113.633,
+          "end": 362.83299999999997
+        },
+        {
+          "title": "Let's Make It Baby",
+          "duration": "4:01",
+          "start": 362.83299999999997,
+          "end": 604.066
+        },
+        {
+          "title": "I Don't Want To Lose You",
+          "duration": "5:24",
+          "start": 604.066,
+          "end": 928.965
+        },
+        {
+          "title": "Money",
+          "duration": "2:47",
+          "start": 928.965,
+          "end": 1096.065
+        },
+        {
+          "title": "Nighttime Is The Right Time",
+          "duration": "3:55",
+          "start": 1096.065,
+          "end": 1331.198
+        }
+      ]
+    },
+    {
+      "id": "Otis_1966",
+      "artist": "Otis Redding",
+      "title": "The Olympia Hall",
+      "city": "Paris",
+      "venue": "The Olympia 1966",
+      "date": "24360",
+      "genre": "",
+      "description": "The Paris performance in 1966 was in doubt until the last minute because Redding was in a dispute with his management. His explosive performance at The Olympia, the day after his 25th birthday, speaks for itself. Backing band: Lee “Royal” Hadley on guitar, G. Alfred Cook on bass, Elbert “Woody” Woodson on drums, Bob Holloway on tenor saxophone, Lee Roy Flemming on baritone saxophone, Charles Fairley on tenor saxophone, Lee Roy Monroe on trumpet, Ambrose Jackson on trumpet, and Clarence “Jay” Johnson on trombone.",
+      "image_url": "https://live-sessions-audio.ams3.cdn.digitaloceanspaces.com/images/Otis1.jpeg?v=1",
+      "audio_url": "https://live-sessions-audio.ams3.cdn.digitaloceanspaces.com/audio/ORedding_1966.mp3?v=1",
+      "tracks": [
+        {
+          "title": "Philly Dog",
+          "duration": "1:10",
+          "start": 0,
+          "end": 70.5
+        },
+        {
+          "title": "Shake",
+          "duration": "4:54",
+          "start": 70.5,
+          "end": 364.966
+        },
+        {
+          "title": "Cupid",
+          "duration": "2:51",
+          "start": 364.966,
+          "end": 536.432
+        },
+        {
+          "title": "My Girl",
+          "duration": "2:53",
+          "start": 536.432,
+          "end": 710.232
+        },
+        {
+          "title": "I've Been Loving You Too Long",
+          "duration": "5:01",
+          "start": 710.232,
+          "end": 1011.998
+        },
+        {
+          "title": "Respect",
+          "duration": "1:53",
+          "start": 1011.998,
+          "end": 1125.464
+        },
+        {
+          "title": "My Lover's Prayer",
+          "duration": "3:14",
+          "start": 1125.464,
+          "end": 1320.297
+        },
+        {
+          "title": "I Can't Turn You Loose",
+          "duration": "2:22",
+          "start": 1320.297,
+          "end": 1462.83
+        },
+        {
+          "title": "(I Can't Get No) Satisfaction",
+          "duration": "5:11",
+          "start": 1462.83,
+          "end": 1774.33
+        }
+      ]
+    },
+    {
+      "id": "Rcharl_1972",
+      "artist": "Ray Charles",
+      "title": "Salle pleyel",
+      "city": "Paris",
+      "venue": "The Pleyel Hall",
+      "date": "26589",
+      "genre": "",
+      "description": "By 1972, Ray Charles had started losing some of his core audience, due to an increasing emphasis on pop, country, and progressive soul. He still performed trademark tunes like ”Georgia On My Mind”, but his fame had passed its first peak. His career was later revived.",
+      "image_url": "https://live-sessions-audio.ams3.cdn.digitaloceanspaces.com/images/Ray_1968_Sthlm.jpeg?v=1",
+      "audio_url": "https://live-sessions-audio.ams3.cdn.digitaloceanspaces.com/audio/RCharl_1972.mp3?v=1",
+      "tracks": [
+        {
+          "title": "Rock Steady (The Raelettes)",
+          "duration": "3:52",
+          "start": 0,
+          "end": 232.533
+        },
+        {
+          "title": "Come Get It, I Got It (The Raelettes)",
+          "duration": "2:29",
+          "start": 232.533,
+          "end": 381.533
+        },
+        {
+          "title": "Bad Water (The Raelettes)",
+          "duration": "3:35",
+          "start": 381.533,
+          "end": 596.533
+        },
+        {
+          "title": "Hold On, I'm Coming (The Raelettes)",
+          "duration": "3:17",
+          "start": 596.533,
+          "end": 793.932
+        },
+        {
+          "title": "Introduction Ray Charles",
+          "duration": "0:47",
+          "start": 793.932,
+          "end": 795.1896666666667
+        },
+        {
+          "title": "Let The Good Times Roll",
+          "duration": "2:49",
+          "start": 795.1896666666667,
+          "end": 964.2226666666667
+        },
+        {
+          "title": "Georgia On My Mind",
+          "duration": "5:44",
+          "start": 964.2226666666667,
+          "end": 1309.1886666666667
+        },
+        {
+          "title": "You Made Me Love You",
+          "duration": "2:57",
+          "start": 1309.1886666666667,
+          "end": 1486.6216666666667
+        },
+        {
+          "title": "Sun Died",
+          "duration": "5:57",
+          "start": 1486.6216666666667,
+          "end": 1844.0216666666665
+        },
+        {
+          "title": "Feel So Bad",
+          "duration": "6:50",
+          "start": 1844.0216666666665,
+          "end": 2254.4206666666664
+        },
+        {
+          "title": "Goin’ Down Slow",
+          "duration": "10:03",
+          "start": 2254.4206666666664,
+          "end": 2857.8536666666664
+        },
+        {
+          "title": "Somebody",
+          "duration": "11:03",
+          "start": 2857.8536666666664,
+          "end": 3521.0526666666665
+        }
+      ]
+    },
+    {
+      "id": "StGe_1959",
+      "artist": "Stan Getz",
+      "title": "The Olympia",
+      "city": "Paris",
+      "venue": "The Olympia 1959",
+      "date": "21553",
+      "genre": "",
+      "description": "Stan Getz was based in Europe, mainly Copenhagen, in the late 50’s, partly due to tax reasons but mainly since he married Swede Monica Silfverskiöld in 1956. This is a performance from the 1959 winter tour of Europe. The band may be the best Getz had during his extended European sojourn, with excellent parts of pianist Martial Solal. The repertoire is mainly standards, including bop classics like \"Cherokee\", \"'Round Midnight\", \"The Squirrel\" and \"Yardbird Suite\".",
+      "image_url": "https://live-sessions-audio.ams3.cdn.digitaloceanspaces.com/images/Stan_2.jpeg?v=1",
+      "audio_url": "https://live-sessions-audio.ams3.cdn.digitaloceanspaces.com/audio/StGe_1959.mp3?v=1",
+      "tracks": [
+        {
+          "title": "Cherokee",
+          "duration": "9:26",
+          "start": 0,
+          "end": 566.699
+        },
+        {
+          "title": "All The Things You Are",
+          "duration": "5:48",
+          "start": 566.699,
+          "end": 915.199
+        },
+        {
+          "title": "Lover Man (With Martial Solal)",
+          "duration": "4:03",
+          "start": 915.199,
+          "end": 1158.299
+        },
+        {
+          "title": "Special Club",
+          "duration": "4:02",
+          "start": 1158.299,
+          "end": 1400.365
+        },
+        {
+          "title": "Round Midnight",
+          "duration": "6:15",
+          "start": 1400.365,
+          "end": 1775.931
+        },
+        {
+          "title": "Softly As A Morning Sunrise",
+          "duration": "10:15",
+          "start": 1775.931,
+          "end": 2391.464
+        },
+        {
+          "title": "Tenderly",
+          "duration": "5:42",
+          "start": 2391.464,
+          "end": 2733.464
+        },
+        {
+          "title": "The Squirrel (With Martial Solal)",
+          "duration": "4:47",
+          "start": 2733.464,
+          "end": 3020.464
+        },
+        {
+          "title": "Yardbird Suite",
+          "duration": "7:10",
+          "start": 3020.464,
+          "end": 3451.397
+        }
+      ]
+    }
+  ]
+}
